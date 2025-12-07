@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "517426820783",
+    "project_id": "cars-are-us-ad1a3",
+    "storage_bucket": "cars-are-us-ad1a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517426820783:android:8f3ddbfcfab96b54d4c65a",
+        "android_client_info": {
+          "package_name": "com.cauapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbjJ0fHUK184bK97QIhuQsTjVyg69mPNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
